@@ -1,4 +1,4 @@
-# vozora-io
+# Bankside Technology Ltd
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,138 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-vozora-io is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://vozora.io/
+Bankside Technology Ltd, trading as Vozora, provides UK‑based VPS hosting billed by the minute. The company runs its own network with dedicated IPv4 and IPv6 addresses, NVMe storage, and offers hourly and monthly plans for developers, bots, and small sites. It emphasizes transparency, open‑source tooling, and a waitlist‑driven launch model, with documentation, pricing, and support available publicly.
+
+**Areas:** Hosting · VPS · UK · Cloud · Infrastructure
+
+## Bankside Technology Ltd on APIs.io
+
+Everything profiled for Bankside Technology Ltd is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vozora-io/](https://apis.io/providers/vozora-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (15)
+
+- [Bankside Technology Ltd Account API](https://apis.io/apis/vozora-io/vozora-io-account-api/) — The account API from Bankside Technology Ltd, for account.
+- [Bankside Technology Ltd Backups API](https://apis.io/apis/vozora-io/vozora-io-backups-api/) — The backups API from Bankside Technology Ltd, for backups.
+- [Bankside Technology Ltd Billing API](https://apis.io/apis/vozora-io/vozora-io-billing-api/) — The billing API from Bankside Technology Ltd, for billing.
+- [Bankside Technology Ltd Buckets API](https://apis.io/apis/vozora-io/vozora-io-buckets-api/) — The buckets API from Bankside Technology Ltd, for buckets.
+- [Bankside Technology Ltd Dns API](https://apis.io/apis/vozora-io/vozora-io-dns-api/) — The dns API from Bankside Technology Ltd, for dns.
+- [Bankside Technology Ltd Firewall API](https://apis.io/apis/vozora-io/vozora-io-firewall-api/) — The firewall API from Bankside Technology Ltd, for firewall.
+- [Bankside Technology Ltd Firewalls API](https://apis.io/apis/vozora-io/vozora-io-firewalls-api/) — The firewalls API from Bankside Technology Ltd, for firewalls.
+- [Bankside Technology Ltd Images API](https://apis.io/apis/vozora-io/vozora-io-images-api/) — The images API from Bankside Technology Ltd, for images.
+- [Bankside Technology Ltd Networks API](https://apis.io/apis/vozora-io/vozora-io-networks-api/) — The networks API from Bankside Technology Ltd, for networks.
+- [Bankside Technology Ltd Plans API](https://apis.io/apis/vozora-io/vozora-io-plans-api/) — The plans API from Bankside Technology Ltd, for plans.
+- [Bankside Technology Ltd Servers API](https://apis.io/apis/vozora-io/vozora-io-servers-api/) — The servers API from Bankside Technology Ltd, for servers.
+- [Bankside Technology Ltd Snapshots API](https://apis.io/apis/vozora-io/vozora-io-snapshots-api/) — The snapshots API from Bankside Technology Ltd, for snapshots.
+- [Bankside Technology Ltd Ssh API](https://apis.io/apis/vozora-io/vozora-io-ssh-api/) — The ssh API from Bankside Technology Ltd, for ssh.
+- [Bankside Technology Ltd Storage API](https://apis.io/apis/vozora-io/vozora-io-storage-api/) — The storage API from Bankside Technology Ltd, for storage.
+- [Bankside Technology Ltd Volumes API](https://apis.io/apis/vozora-io/vozora-io-volumes-api/) — The volumes API from Bankside Technology Ltd, for volumes.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Bankside Technology Ltd Agentic Access](https://apis.io/agentic-access/vozora-io/vozora-io-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vozora Io Context](https://apis.io/jsonld/vozora-io/vozora-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Bankside Technology Ltd API Rules](https://apis.io/rules/vozora-io/vozora-io-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Bankside Technology Ltd Authentication](https://apis.io/security/vozora-io/vozora-io-authentication/)
+- [Bankside Technology Ltd Domain Security](https://apis.io/security/vozora-io/vozora-io-domain-security/)
+- [Bankside Technology Ltd Vulnerability Disclosure](https://apis.io/security/vozora-io/vozora-io-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Bankside Technology Ltd Plans Pricing](https://apis.io/plans/vozora-io/vozora-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vozora.io/)
+- [Documentation](https://www.vozora.io/docs)
+- [Getting started](https://www.vozora.io/docs/getting-started)
+- [API reference](https://www.vozora.io/docs/api/reference)
+- [Pricing](https://www.vozora.io/pricing)
+- [Blog](https://www.vozora.io/blog)
+- [Terms of service](https://www.vozora.io/terms)
+- [Privacy policy](https://www.vozora.io/privacy)
+- [Status](https://www.vozora.io/status)
+
+## API Evangelist rating
+
+**Kin Score 54.2** — developing · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 49.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 49.3 |
+| Access clarity | 48.5 |
+
+**Agent readiness 29.9** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vozora-io/](https://apis.io/providers/vozora-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Bankside Technology Ltd: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vozora-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
